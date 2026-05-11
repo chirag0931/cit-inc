@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+.material-symbols-outlined.fill {
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+.gradient-metal {
+  background: linear-gradient(135deg, rgba(30, 41, 59, 0.8) 0%, rgba(15, 23, 42, 0.9) 100%);
+}
+.machinery-card-gradient {
+  background: linear-gradient(135deg, rgba(30, 41, 59, 1) 0%, rgba(15, 23, 42, 1) 100%);
+}
+.hero-gradient {
+  background: linear-gradient(to right, rgba(8, 20, 37, 0.95), rgba(8, 20, 37, 0.6)), url('/hero-machinery.jpg');
+  background-size: cover;
+  background-position: center;
+}
+.glass-panel {
+  background: rgba(30, 41, 59, 0.4);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(69, 70, 77, 0.3);
+}
+.metallic-gradient {
+  background: linear-gradient(135deg, rgba(30, 41, 59, 0.9) 0%, rgba(15, 23, 42, 0.95) 100%);
+}
+.hero-texture {
+  background-image: radial-gradient(circle at 2px 2px, rgba(255, 255, 255, 0.05) 1px, transparent 0);
+  background-size: 32px 32px;
+}
+.spec-leader {
+  border-bottom: 1px dotted var(--color-outline-variant);
+  margin: 0 8px;
+  flex-grow: 1;
+  transform: translateY(-6px);
+}
+
+@theme {
+  /* Colors */
+  --color-inverse-primary: #565e74;
+  --color-on-background: #d8e3fb;
+  --color-on-primary-container: #798098;
+  --color-surface-bright: #2f3a4c;
+  --color-on-error: #690005;
+  --color-tertiary: #e8c444;
+  --color-secondary-fixed: #d4e4fa;
+  --color-outline: #909097;
+  --color-surface-container-lowest: #040e1f;
+  --color-surface-container-low: #111c2d;
+  --color-surface-dim: #081425;
+  --color-secondary-fixed-dim: #b9c8de;
+  --color-background: #081425;
+  --color-primary-fixed: #dae2fd;
+  --color-secondary: #b9c8de;
+  --color-primary-fixed-dim: #bec6e0;
+  --color-on-surface: #d8e3fb;
+  --color-surface-variant: #2a3548;
+  --color-error: #ffb4ab;
+  --color-primary-container: #0f172a;
+  --color-surface: #081425;
+  --color-surface-container-high: #1f2a3c;
+  --color-surface-container-highest: #2a3548;
+  --color-surface-tint: #bec6e0;
+  --color-on-tertiary-fixed: #231b00;
+  --color-inverse-surface: #d8e3fb;
+  --color-tertiary-fixed-dim: #e8c344;
+  --color-on-secondary-fixed: #0d1c2d;
+  --color-outline-variant: #45464d;
+  --color-error-container: #93000a;
+  --color-tertiary-container: #cba829;
+  --color-on-secondary-fixed-variant: #39485a;
+  --color-tertiary-fixed: #ffe081;
+  --color-secondary-container: #39485a;
+  --color-primary: #bec6e0;
+  --color-on-tertiary-fixed-variant: #564500;
+  --color-on-secondary-container: #a7b6cc;
+  --color-on-secondary: #233143;
+  --color-inverse-on-surface: #263143;
+  --color-on-primary-fixed-variant: #3f465c;
+  --color-on-primary-fixed: #131b2e;
+  --color-on-tertiary-container: #4e3e00;
+  --color-on-surface-variant: #c6c6cd;
+  --color-on-primary: #283044;
+  --color-surface-container: #152031;
+  --color-on-tertiary: #3c2f00;
+  --color-on-error-container: #ffdad6;
+
+  /* Border radius overrides */
+  --radius: 0.125rem;
+  --radius-lg: 0.25rem;
+  --radius-xl: 0.5rem;
+  --radius-full: 0.75rem;
+
+  /* Custom spacing */
+  --spacing-gutter: 24px;
+  --spacing-container-max: 1440px;
+  --spacing-margin-edge: 48px;
+  --spacing-unit: 8px;
+  --spacing-section-gap: 80px;
+
+  /* Font families */
+  --font-headline-lg: var(--font-inter);
+  --font-label-caps: var(--font-space-grotesk);
+  --font-body-md: var(--font-inter);
+  --font-display-xl: var(--font-inter);
+  --font-body-lg: var(--font-inter);
+  --font-headline-md: var(--font-inter);
+  --font-mono-data: var(--font-space-grotesk);
+
+  /* Font sizes */
+  --text-headline-lg: 36px;
+  --text-headline-lg--line-height: 44px;
+  --text-headline-lg--letter-spacing: -0.01em;
+  --text-headline-lg--font-weight: 600;
+
+  --text-label-caps: 12px;
+  --text-label-caps--line-height: 16px;
+  --text-label-caps--letter-spacing: 0.1em;
+  --text-label-caps--font-weight: 600;
+
+  --text-body-md: 16px;
+  --text-body-md--line-height: 24px;
+  --text-body-md--font-weight: 400;
+
+  --text-display-xl: 60px;
+  --text-display-xl--line-height: 72px;
+  --text-display-xl--letter-spacing: -0.02em;
+  --text-display-xl--font-weight: 700;
+
+  --text-body-lg: 18px;
+  --text-body-lg--line-height: 28px;
+  --text-body-lg--font-weight: 400;
+
+  --text-headline-md: 24px;
+  --text-headline-md--line-height: 32px;
+  --text-headline-md--font-weight: 600;
+
+  --text-mono-data: 14px;
+  --text-mono-data--line-height: 20px;
+  --text-mono-data--font-weight: 500;
+}
