@@ -49,7 +49,7 @@ export default function Home() {
         <section className="relative min-h-[921px] flex items-center justify-center overflow-hidden border-b border-outline-variant bg-surface-container-lowest">
           <div className="absolute inset-0 z-0">
             <Image
-              src="/industrial-machinery-background.jpg"
+              src="/Enhanced Image.jpeg"
               alt="Industrial Machinery Background"
               fill
               className="object-cover opacity-30 mix-blend-luminosity"
@@ -101,7 +101,7 @@ export default function Home() {
               <div className="group relative overflow-hidden rounded-lg border border-outline-variant bg-surface-container hover:border-outline transition-colors duration-300 flex flex-col min-h-[500px]">
                 <div className="absolute inset-0 z-0">
                   <Image
-                    src="/glt-threshing-equipment.jpg"
+                    src="/Tipping Machine .jpg"
                     alt="GLT Plant"
                     fill
                     className="object-cover opacity-20 group-hover:opacity-30 transition-opacity duration-500"
@@ -142,7 +142,7 @@ export default function Home() {
               <div className="group relative overflow-hidden rounded-lg border border-outline-variant bg-surface-container hover:border-outline transition-colors duration-300 flex flex-col min-h-[500px]">
                 <div className="absolute inset-0 z-0">
                   <Image
-                    src="/primary-processing-drum.jpg"
+                    src="/Stem Cleaning.jpg"
                     alt="Primary Processing"
                     fill
                     className="object-cover opacity-20 group-hover:opacity-30 transition-opacity duration-500"
@@ -234,7 +234,7 @@ export default function Home() {
               <div className="w-full md:w-1/2">
                 <div className="relative rounded-lg border border-outline-variant p-2 bg-surface">
                   <Image
-                    src="/engineering-blueprints-schematics.jpg"
+                    src="/Central Panel.jpeg"
                     alt="Engineering Excellence"
                     width={800}
                     height={533}
