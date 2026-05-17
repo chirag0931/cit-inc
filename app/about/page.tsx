@@ -1,63 +1,11 @@
 import Image from "next/image";
 import Link from "next/link";
+import Navbar from "../components/Navbar";
 
 export default function AboutPage() {
   return (
     <div className="bg-surface text-on-surface min-h-screen flex flex-col antialiased selection:bg-tertiary selection:text-on-tertiary">
-      {/* Header */}
-      <header className="bg-surface text-tertiary border-b border-outline-variant sticky top-0 z-50">
-        <div className="max-w-container-max mx-auto px-margin-edge flex justify-between items-center h-20 w-full relative">
-          <div className="flex items-center">
-            <Link
-              href="/"
-              className="flex items-center gap-2 text-headline-md font-headline-md font-bold tracking-tight text-on-surface"
-            >
-              <span className="material-symbols-outlined text-tertiary text-[32px]">
-                precision_manufacturing
-              </span>
-              <span>CIT Inc.</span>
-            </Link>
-            <nav className="absolute left-1/2 -translate-x-1/2 hidden md:flex gap-8">
-              <Link
-                className="text-on-surface-variant font-label-caps text-label-caps hover:text-tertiary transition-colors duration-300"
-                href="/machinery"
-              >
-                Machinery
-              </Link>
-              <Link
-                className="text-tertiary border-b-2 border-tertiary pb-1 font-label-caps text-label-caps hover:text-tertiary transition-colors duration-300"
-                href="/about"
-              >
-                About
-              </Link>
-              <Link
-                className="text-on-surface-variant font-label-caps text-label-caps hover:text-tertiary transition-colors duration-300"
-                href="/contact"
-              >
-                Contact
-              </Link>
-            </nav>
-          </div>
-          <div className="flex items-center gap-6">
-            <div className="hidden lg:flex items-center gap-4">
-              <button className="text-on-surface-variant hover:text-tertiary transition-colors duration-300 scale-95 active:scale-90">
-                <span className="material-symbols-outlined">language</span>
-              </button>
-              <button className="text-on-surface-variant hover:text-tertiary transition-colors duration-300 scale-95 active:scale-90">
-                <span className="material-symbols-outlined">
-                  settings_input_component
-                </span>
-              </button>
-            </div>
-            <Link
-              href="/contact"
-              className="bg-tertiary text-on-tertiary px-6 py-3 rounded font-label-caps text-label-caps hover:bg-tertiary-fixed transition-colors duration-300 scale-95 active:scale-90 shadow-[0_0_15px_rgba(232,196,68,0.2)]"
-            >
-              Request Quote
-            </Link>
-          </div>
-        </div>
-      </header>
+      <Navbar activePage="about" />
 
       <main className="flex-grow flex flex-col gap-section-gap pb-section-gap">
         {/* Hero Section */}

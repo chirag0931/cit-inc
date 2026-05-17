@@ -1,46 +1,9 @@
-import Link from "next/link";
+import Navbar from "../components/Navbar";
 
 export default function ContactPage() {
   return (
     <div className="bg-background text-on-background font-body-md min-h-screen flex flex-col">
-      {/* TopNavBar */}
-      <header className="fixed top-0 w-full z-50 bg-background/95 border-b border-outline-variant/30 backdrop-blur-md shadow-sm">
-        <div className="max-w-container-max mx-auto px-margin-edge flex justify-between items-center h-20">
-          <Link href="/" className="flex items-center gap-2">
-            <span className="material-symbols-outlined text-tertiary text-[32px]">
-              precision_manufacturing
-            </span>
-            <span className="text-headline-md font-headline-md font-bold tracking-tight text-on-surface">
-              CIT Inc.
-            </span>
-          </Link>
-          <nav className="hidden md:flex space-x-gutter">
-            <Link
-              className="font-label-caps text-label-caps text-on-surface-variant hover:text-tertiary transition-colors duration-300"
-              href="/machinery"
-            >
-              Machinery
-            </Link>
-            <Link
-              className="font-label-caps text-label-caps text-on-surface-variant hover:text-tertiary transition-colors duration-300"
-              href="/about"
-            >
-              About
-            </Link>
-            <Link
-              className="font-label-caps text-label-caps text-tertiary font-bold border-b-2 border-tertiary pb-1 active:scale-95 transition-transform"
-              href="/contact"
-            >
-              Contact
-            </Link>
-          </nav>
-          <div className="flex items-center space-x-4">
-            <Link href="/contact" className="bg-tertiary text-on-tertiary font-label-caps text-label-caps px-6 py-3 rounded hover:bg-tertiary-container transition-colors active:scale-95 flex items-center gap-2">
-              Request Quote
-            </Link>
-          </div>
-        </div>
-      </header>
+      <Navbar activePage="contact" />
 
       <main className="flex-grow pt-20">
         {/* Hero Section */}

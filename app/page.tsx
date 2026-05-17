@@ -1,48 +1,11 @@
 import Image from "next/image";
 import Link from "next/link";
+import Navbar from "./components/Navbar";
 
 export default function Home() {
   return (
     <>
-      {/* TopNavBar */}
-      <nav className="fixed top-0 w-full z-50 bg-surface border-b border-outline-variant transition-all duration-300">
-        <div className="max-w-container-max mx-auto px-margin-edge flex justify-between items-center h-20">
-          <Link href="/" className="flex items-center gap-2">
-            <span className="material-symbols-outlined text-tertiary text-[32px]">
-              precision_manufacturing
-            </span>
-            <span className="text-headline-md font-headline-lg font-bold text-on-surface tracking-tight">
-              CIT Inc.
-            </span>
-          </Link>
-          <div className="hidden md:flex space-x-8 items-center">
-            <Link
-              className="font-label-caps text-label-caps text-on-surface-variant hover:text-tertiary transition-colors duration-300"
-              href="/machinery"
-            >
-              Machinery
-            </Link>
-            <Link
-              className="font-label-caps text-label-caps text-on-surface-variant hover:text-tertiary transition-colors duration-300"
-              href="/about"
-            >
-              About
-            </Link>
-            <Link
-              className="font-label-caps text-label-caps text-on-surface-variant hover:text-tertiary transition-colors duration-300"
-              href="/contact"
-            >
-              Contact
-            </Link>
-          </div>
-          <Link href="/contact" className="bg-tertiary text-on-tertiary font-label-caps text-label-caps px-6 py-3 rounded hover:bg-tertiary-fixed transition-colors duration-300 scale-95 active:scale-90 hidden md:block">
-            Request Quote
-          </Link>
-          <button className="md:hidden text-on-surface">
-            <span className="material-symbols-outlined text-3xl">menu</span>
-          </button>
-        </div>
-      </nav>
+      <Navbar />
 
       <main className="pt-20">
         {/* Hero Section */}
