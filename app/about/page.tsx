@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import Navbar from "../components/Navbar";
+import Icon from "../components/Icon";
 
 export default function AboutPage() {
   return (
@@ -12,13 +13,20 @@ export default function AboutPage() {
         <section className="relative pt-24 pb-32 px-margin-edge overflow-hidden border-b border-surface-container-high">
           <div className="absolute inset-0 bg-gradient-to-br from-surface to-surface-container z-0"></div>
           <div
-            className="absolute right-0 top-0 w-1/2 h-full opacity-20 bg-cover bg-center"
+            className="absolute right-0 top-0 w-1/2 h-full opacity-20"
             style={{
-              backgroundImage:
-                "url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80')",
               maskImage: "linear-gradient(to right, transparent, black)",
+              WebkitMaskImage: "linear-gradient(to right, transparent, black)",
             }}
-          ></div>
+          >
+            <Image
+              src="/engineering-blueprints-schematics.jpg"
+              alt=""
+              fill
+              className="object-cover"
+              sizes="50vw"
+            />
+          </div>
           <div className="max-w-container-max mx-auto relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-gutter">
             <div className="lg:col-span-8 flex flex-col gap-6">
               <div className="flex items-center gap-2">
@@ -58,9 +66,7 @@ export default function AboutPage() {
               />
               <div className="absolute bottom-8 left-8 z-20 flex flex-col gap-2">
                 <div className="bg-surface/80 backdrop-blur-md border border-outline-variant px-4 py-2 inline-flex items-center gap-2 rounded">
-                  <span className="material-symbols-outlined text-tertiary">
-                    engineering
-                  </span>
+                  <Icon name="engineering" className="text-tertiary" size={24} />
                   <span className="font-mono-data text-mono-data text-on-surface">
                     Processing Experts
                   </span>
@@ -124,9 +130,7 @@ export default function AboutPage() {
               {/* Card 1 */}
               <div className="bg-surface border border-outline-variant p-8 flex flex-col gap-6 hover:border-tertiary/50 transition-colors duration-300 relative group overflow-hidden rounded">
                 <div className="w-12 h-12 bg-primary-container text-tertiary flex items-center justify-center rounded border border-outline-variant">
-                  <span className="material-symbols-outlined">
-                    precision_manufacturing
-                  </span>
+                  <Icon name="precision_manufacturing" size={24} />
                 </div>
                 <h3 className="font-headline-md text-headline-md text-on-surface">
                   Processing Excellence
@@ -141,7 +145,7 @@ export default function AboutPage() {
               {/* Card 2 */}
               <div className="bg-surface border border-outline-variant p-8 flex flex-col gap-6 hover:border-tertiary/50 transition-colors duration-300 relative group overflow-hidden rounded">
                 <div className="w-12 h-12 bg-primary-container text-tertiary flex items-center justify-center rounded border border-outline-variant">
-                  <span className="material-symbols-outlined">factory</span>
+                  <Icon name="factory" size={24} />
                 </div>
                 <h3 className="font-headline-md text-headline-md text-on-surface">
                   Manufacturing Precision
@@ -156,7 +160,7 @@ export default function AboutPage() {
               {/* Card 3 */}
               <div className="bg-surface border border-outline-variant p-8 flex flex-col gap-6 hover:border-tertiary/50 transition-colors duration-300 relative group overflow-hidden rounded">
                 <div className="w-12 h-12 bg-primary-container text-tertiary flex items-center justify-center rounded border border-outline-variant">
-                  <span className="material-symbols-outlined">architecture</span>
+                  <Icon name="architecture" size={24} />
                 </div>
                 <h3 className="font-headline-md text-headline-md text-on-surface">
                   Strategic Project Management
@@ -196,9 +200,7 @@ export default function AboutPage() {
               className="relative z-10 bg-tertiary text-on-tertiary px-8 py-4 rounded font-label-caps text-label-caps hover:bg-tertiary-fixed transition-colors duration-300 shadow-[0_0_20px_rgba(232,196,68,0.25)] flex items-center gap-2"
             >
               <span>Discuss Your Project with Our Experts</span>
-              <span className="material-symbols-outlined text-[18px]">
-                arrow_forward
-              </span>
+              <Icon name="arrow_forward" size={18} />
             </Link>
           </div>
         </section>

@@ -31,10 +31,6 @@ export default function RootLayout({
       className={`dark ${inter.variable} ${spaceGrotesk.variable}`}
     >
       <body className="bg-background text-on-surface font-body-md antialiased selection:bg-tertiary selection:text-on-tertiary">
-        <link
-          rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
-        />
         {children}
       </body>
     </html>

@@ -1,4 +1,5 @@
 import Navbar from "../components/Navbar";
+import Icon from "../components/Icon";
 
 export default function ContactPage() {
   return (
@@ -99,9 +100,7 @@ export default function ContactPage() {
                   Global Headquarters
                 </h2>
                 <div className="flex items-start gap-4 mb-6">
-                  <span className="material-symbols-outlined text-tertiary text-2xl">
-                    location_on
-                  </span>
+                  <Icon name="location_on" className="text-tertiary shrink-0" size={24} />
                   <div>
                     <p className="font-body-lg text-body-lg text-on-surface">
                       CIT Industrial Park, Bldg 4
@@ -123,9 +122,7 @@ export default function ContactPage() {
                 <div className="space-y-4">
                   <div className="flex justify-between items-center bg-surface-container p-4 border border-outline-variant/30 rounded">
                     <div className="flex items-center gap-3">
-                      <span className="material-symbols-outlined text-tertiary">
-                        support_agent
-                      </span>
+                      <Icon name="support_agent" className="text-tertiary" size={24} />
                       <span className="font-mono-data text-mono-data text-on-surface">
                         Global Support
                       </span>
@@ -136,9 +133,7 @@ export default function ContactPage() {
                   </div>
                   <div className="flex justify-between items-center bg-surface-container p-4 border border-outline-variant/30 rounded">
                     <div className="flex items-center gap-3">
-                      <span className="material-symbols-outlined text-tertiary">
-                        monetization_on
-                      </span>
+                      <Icon name="monetization_on" className="text-tertiary" size={24} />
                       <span className="font-mono-data text-mono-data text-on-surface">
                         Technical Sales
                       </span>
@@ -179,9 +174,7 @@ export default function ContactPage() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-gutter">
               <div className="metallic-gradient p-6 border border-outline-variant/50 rounded-lg hover:border-tertiary/50 transition-colors">
                 <div className="flex items-center gap-3 mb-4">
-                  <span className="material-symbols-outlined text-tertiary text-3xl">
-                    public
-                  </span>
+                  <Icon name="public" className="text-tertiary" size={30} />
                   <h3 className="font-headline-md text-headline-md text-on-surface">
                     North America
                   </h3>
@@ -208,9 +201,7 @@ export default function ContactPage() {
 
               <div className="metallic-gradient p-6 border border-outline-variant/50 rounded-lg hover:border-tertiary/50 transition-colors">
                 <div className="flex items-center gap-3 mb-4">
-                  <span className="material-symbols-outlined text-tertiary text-3xl">
-                    public
-                  </span>
+                  <Icon name="public" className="text-tertiary" size={30} />
                   <h3 className="font-headline-md text-headline-md text-on-surface">
                     Europe
                   </h3>
@@ -237,9 +228,7 @@ export default function ContactPage() {
 
               <div className="metallic-gradient p-6 border border-outline-variant/50 rounded-lg hover:border-tertiary/50 transition-colors">
                 <div className="flex items-center gap-3 mb-4">
-                  <span className="material-symbols-outlined text-tertiary text-3xl">
-                    public
-                  </span>
+                  <Icon name="public" className="text-tertiary" size={30} />
                   <h3 className="font-headline-md text-headline-md text-on-surface">
                     Asia Pacific
                   </h3>

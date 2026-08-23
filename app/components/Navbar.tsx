@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import Icon from "./Icon";
 
 const links = [
   { href: "/machinery", label: "Machinery" },
@@ -16,9 +17,7 @@ export default function Navbar({ activePage }: { activePage?: string }) {
     <header className="fixed top-0 w-full z-50 bg-surface border-b border-outline-variant">
       <div className="max-w-container-max mx-auto px-margin-edge flex justify-between items-center h-20">
         <Link href="/" className="flex items-center gap-2">
-          <span className="material-symbols-outlined text-tertiary text-[32px]">
-            precision_manufacturing
-          </span>
+          <Icon name="precision_manufacturing" className="text-tertiary" size={32} />
           <span className="text-headline-md font-headline-lg font-bold text-on-surface tracking-tight">
             CIT Inc.
           </span>
@@ -52,9 +51,7 @@ export default function Navbar({ activePage }: { activePage?: string }) {
           aria-label={menuOpen ? "Close menu" : "Open menu"}
           onClick={() => setMenuOpen((o) => !o)}
         >
-          <span className="material-symbols-outlined text-3xl">
-            {menuOpen ? "close" : "menu"}
-          </span>
+          <Icon name={menuOpen ? "close" : "menu"} size={30} />
         </button>
       </div>
 

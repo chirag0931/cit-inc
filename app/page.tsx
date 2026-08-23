@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import Navbar from "./components/Navbar";
+import Icon from "./components/Icon";
 
 export default function Home() {
   return (
@@ -74,12 +75,7 @@ export default function Home() {
                 </div>
                 <div className="relative z-10 p-8 flex flex-col h-full justify-end">
                   <div className="w-12 h-12 bg-surface-variant rounded flex items-center justify-center mb-6 border border-outline-variant">
-                    <span
-                      className="material-symbols-outlined text-tertiary"
-                      style={{ fontVariationSettings: "'FILL' 1" }}
-                    >
-                      factory
-                    </span>
+                    <Icon name="factory" className="text-tertiary" size={24} />
                   </div>
                   <h3 className="font-headline-md text-headline-md text-on-surface mb-4">
                     Green Leaf Threshing Plants
@@ -94,9 +90,7 @@ export default function Home() {
                     href="#"
                   >
                     EXPLORE GLT SYSTEMS{" "}
-                    <span className="material-symbols-outlined ml-2 text-sm">
-                      arrow_forward
-                    </span>
+                    <Icon name="arrow_forward" className="ml-2" size={14} />
                   </a>
                 </div>
               </div>
@@ -115,12 +109,7 @@ export default function Home() {
                 </div>
                 <div className="relative z-10 p-8 flex flex-col h-full justify-end">
                   <div className="w-12 h-12 bg-surface-variant rounded flex items-center justify-center mb-6 border border-outline-variant">
-                    <span
-                      className="material-symbols-outlined text-tertiary"
-                      style={{ fontVariationSettings: "'FILL' 1" }}
-                    >
-                      precision_manufacturing
-                    </span>
+                    <Icon name="precision_manufacturing" className="text-tertiary" size={24} />
                   </div>
                   <h3 className="font-headline-md text-headline-md text-on-surface mb-4">
                     Primary Processing Equipment
@@ -135,9 +124,7 @@ export default function Home() {
                     href="#"
                   >
                     VIEW EQUIPMENT{" "}
-                    <span className="material-symbols-outlined ml-2 text-sm">
-                      arrow_forward
-                    </span>
+                    <Icon name="arrow_forward" className="ml-2" size={14} />
                   </a>
                 </div>
               </div>
@@ -166,9 +153,7 @@ export default function Home() {
                 </p>
                 <div className="space-y-4">
                   <div className="flex items-start">
-                    <span className="material-symbols-outlined text-tertiary mt-1 mr-4">
-                      verified
-                    </span>
+                    <Icon name="verified" className="text-tertiary mt-1 mr-4 shrink-0" size={24} />
                     <div>
                       <h4 className="font-mono-data text-mono-data text-on-surface mb-1">
                         ISO 9001 Certified Engineering
@@ -179,9 +164,7 @@ export default function Home() {
                     </div>
                   </div>
                   <div className="flex items-start">
-                    <span className="material-symbols-outlined text-tertiary mt-1 mr-4">
-                      analytics
-                    </span>
+                    <Icon name="analytics" className="text-tertiary mt-1 mr-4 shrink-0" size={24} />
                     <div>
                       <h4 className="font-mono-data text-mono-data text-on-surface mb-1">
                         Advanced Diagnostics
@@ -201,6 +184,7 @@ export default function Home() {
                     alt="Engineering Excellence"
                     width={800}
                     height={533}
+                    sizes="(max-width: 768px) 100vw, 50vw"
                     className="w-full h-auto rounded opacity-80"
                   />
                 </div>
