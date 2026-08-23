@@ -20,7 +20,7 @@ export default function AboutPage() {
             }}
           >
             <Image
-              src="/engineering-blueprints-schematics.jpg"
+              src="/Processing.jpg"
               alt=""
               fill
               className="object-cover"
