@@ -1,5 +1,6 @@
 import Navbar from "../components/Navbar";
 import Icon from "../components/Icon";
+import ContactForm from "./ContactForm";
 
 export default function ContactPage() {
   return (
@@ -26,72 +27,7 @@ export default function ContactPage() {
         <section className="py-section-gap px-margin-edge max-w-container-max mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-gutter lg:gap-16">
             {/* Contact Form */}
-            <div className="metallic-gradient border border-outline-variant/50 rounded-lg p-8 shadow-lg">
-              <h2 className="font-headline-lg text-headline-lg text-on-surface mb-8">
-                Send an Inquiry
-              </h2>
-              <form className="space-y-6">
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                  <div>
-                    <label className="block font-label-caps text-label-caps text-on-surface-variant mb-2">
-                      Name
-                    </label>
-                    <input
-                      className="w-full bg-surface-dim border border-outline-variant/50 rounded px-4 py-3 text-on-surface focus:border-tertiary focus:ring-1 focus:ring-tertiary focus:outline-none transition-colors"
-                      placeholder="Full Name"
-                      type="text"
-                    />
-                  </div>
-                  <div>
-                    <label className="block font-label-caps text-label-caps text-on-surface-variant mb-2">
-                      Company
-                    </label>
-                    <input
-                      className="w-full bg-surface-dim border border-outline-variant/50 rounded px-4 py-3 text-on-surface focus:border-tertiary focus:ring-1 focus:ring-tertiary focus:outline-none transition-colors"
-                      placeholder="Company Name"
-                      type="text"
-                    />
-                  </div>
-                </div>
-                <div>
-                  <label className="block font-label-caps text-label-caps text-on-surface-variant mb-2">
-                    Email Address
-                  </label>
-                  <input
-                    className="w-full bg-surface-dim border border-outline-variant/50 rounded px-4 py-3 text-on-surface focus:border-tertiary focus:ring-1 focus:ring-tertiary focus:outline-none transition-colors"
-                    placeholder="corporate@email.com"
-                    type="email"
-                  />
-                </div>
-                <div>
-                  <label className="block font-label-caps text-label-caps text-on-surface-variant mb-2">
-                    Subject
-                  </label>
-                  <select className="w-full bg-surface-dim border border-outline-variant/50 rounded px-4 py-3 text-on-surface focus:border-tertiary focus:ring-1 focus:ring-tertiary focus:outline-none transition-colors appearance-none">
-                    <option>Technical Sales</option>
-                    <option>Global Support</option>
-                    <option>ISO Inquiry</option>
-                    <option>Other</option>
-                  </select>
-                </div>
-                <div>
-                  <label className="block font-label-caps text-label-caps text-on-surface-variant mb-2">
-                    Message
-                  </label>
-                  <textarea
-                    className="w-full bg-surface-dim border border-outline-variant/50 rounded px-4 py-3 text-on-surface focus:border-tertiary focus:ring-1 focus:ring-tertiary focus:outline-none transition-colors"
-                    placeholder="Detailed inquiry specifications..."
-                    rows={5}
-                  ></textarea>
-                </div>
-                <button
-                  className="w-full bg-tertiary text-on-tertiary font-label-caps text-label-caps py-4 rounded hover:bg-tertiary-container transition-colors active:scale-95"
-                  type="submit"
-                >
-                  Submit Inquiry
-                </button>
-              </form>
-            </div>
+            <ContactForm />
 
             {/* Contact Info */}
             <div className="flex flex-col space-y-10">
